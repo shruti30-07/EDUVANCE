@@ -1,0 +1,8 @@
+# EDUVANCE Python Analytics Engine Dependencies
+# Core PHP -> Python integration uses only Python 3 standard library modules
+# (json, statistics, csv, html, argparse, datetime) so it works out of the box
+# on XAMPP/MAMP without extra installations.
+#
+# Optional: install mysql-connector-python only if you want to run
+# `python3 python/analytics_engine.py --from-db` directly from the CLI.
+mysql-connector-python>=8.4.0
